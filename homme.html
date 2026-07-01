@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection Homme — EMVENT Sunset Club</title>
+  <meta name="description" content="T-shirt oversized & short homme EMVENT Sunset Club. Base blanche, print Tiffany Blue ou Coral.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html" style="color:var(--coral)">Homme</a></li>
+    <li><a href="waitlist.html">Waitlist</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="openCart()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Panier <span class="cart-count"></span>
+    </button>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile">
+  <button class="nav-mobile-close" id="mobile-close">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+</div>
+
+<!-- ═══ PAGE BANNER ═══ -->
+<div class="page-banner">
+  <div class="page-banner-bg homme-bg"></div>
+  <div class="page-banner-content">
+    <p class="page-banner-eyebrow">Sunset Club · 2026</p>
+    <h1 class="page-banner-title">COLLECTION<br>HOMME</h1>
+    <span class="page-banner-script" style="color:var(--coral)">blanc · print bicolore</span>
+  </div>
+</div>
+
+<!-- ═══ COLORWAYS SHOWCASE ═══ -->
+<div class="colorways-showcase">
+  <div class="colorway-panel bicolor-panel">
+    <span class="colorway-label" style="color:var(--tiffany)">LE PRINT</span>
+    <div class="colorway-swatch swatch-bicolor"></div>
+    <h3 class="colorway-name">Print<br>Bicolore</h3>
+    <p class="colorway-desc">Une seule sérigraphie, deux couleurs : Tiffany Blue et Coral Sunset réunis sur un même print. L'intensité d'un coucher de soleil de club, imprimée sur coton blanc premium.</p>
+    <p style="font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:3px;color:rgba(255,255,255,0.3);">#81D8D0 + #FF6F61</p>
+  </div>
+  <div class="colorway-panel" style="background:linear-gradient(135deg,#161616 0%,#1c1c1c 100%);">
+    <span class="colorway-label" style="color:rgba(255,255,255,0.6)">LA BASE</span>
+    <div class="colorway-swatch" style="background:#f0f0ec;"></div>
+    <h3 class="colorway-name">Blanc<br>Premium</h3>
+    <p class="colorway-desc">Coton épais blanc immaculé, coupe oversized pour le tee et short assorti. La toile parfaite pour faire ressortir toute l'intensité du print bicolore.</p>
+    <p style="font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:3px;color:rgba(255,255,255,0.3);">Base blanche · 100% coton</p>
+  </div>
+</div>
+
+<!-- ═══ PRODUCTS ═══ -->
+<section class="section">
+  <div class="section-header">
+    <p class="section-eyebrow">Ensemble &amp; séparés · print bicolore</p>
+    <h2 class="section-title">OVERSIZED TEE &amp; SHORT</h2>
+    <span class="section-script" style="color:var(--coral)">blanc avec print sérigraphié</span>
+  </div>
+
+  <!-- ── ENSEMBLES (en premier) ── -->
+  <div style="margin-bottom:16px;">
+    <p style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:5px;color:var(--text-muted);margin-bottom:16px;">— ENSEMBLES · ÉCONOMISEZ 10€ —</p>
+  </div>
+  <div class="products-grid" style="margin-bottom:56px;">
+
+    <!-- Ensemble — Print Bicolore -->
+    <div class="product-card ensemble-card-bicolor">
+      <div class="product-image">
+        <div class="product-image-placeholder bg-white-product">
+          <!-- Visuel produit à venir : déposer images/tee-homme.jpg & images/short-homme.jpg -->
+          <img src="images/tee-homme.jpg" alt="T-Shirt Oversized print bicolore" class="product-photo-left" onerror="this.style.display='none'">
+          <img src="images/short-homme.jpg" alt="Short assorti print bicolore" class="product-photo-right" onerror="this.style.display='none'">
+          <svg width="160" height="190" viewBox="0 0 310 380" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.95">
+            <!-- Tee (haut) -->
+            <path d="M55 18 Q155 2 255 18 L285 88 L252 98 L246 188 L64 188 L58 98 L25 88 Z" fill="#f0f0ec"/>
+            <path d="M90 18 Q155 34 220 18" stroke="#cccccc" stroke-width="1.5" fill="none"/>
+            <!-- Print bicolore sur le tee -->
+            <text x="155" y="128" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="24" fill="#81D8D0" letter-spacing="3">EMVENT</text>
+            <text x="155" y="152" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#FF6F61" letter-spacing="6" opacity="0.9">SUNSET CLUB</text>
+            <line x1="118" y1="138" x2="155" y2="138" stroke="#81D8D0" stroke-width="0.8" opacity="0.5"/>
+            <line x1="155" y1="138" x2="192" y2="138" stroke="#FF6F61" stroke-width="0.8" opacity="0.5"/>
+            <!-- Short (bas) -->
+            <path d="M28 214 L282 214 L300 282 L250 282 L240 372 L70 372 L60 282 L10 282 Z" fill="#f0f0ec"/>
+            <line x1="28" y1="220" x2="282" y2="220" stroke="#cccccc" stroke-width="1"/>
+            <text x="148" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#81D8D0" letter-spacing="2" font-weight="700">S</text>
+            <text x="164" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#FF6F61" letter-spacing="2" font-weight="700">C</text>
+          </svg>
+          <span style="position:absolute;bottom:14px;font-size:9px;letter-spacing:3px;opacity:0.4">ENSEMBLE</span>
+        </div>
+        <span class="product-badge badge-bicolor">Print Bicolore</span>
+        <div class="product-quick-add">
+          <p style="font-size:10px;letter-spacing:3px;color:var(--text-muted);margin-bottom:8px;font-family:'Bebas Neue',sans-serif;">TAILLE RAPIDE</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="size-btn" onclick="quickAdd('ens-h','Ensemble SC Homme','Print Bicolore','bg-white-product',50,'S')">S</button>
+            <button class="size-btn" onclick="quickAdd('ens-h','Ensemble SC Homme','Print Bicolore','bg-white-product',50,'M')">M</button>
+            <button class="size-btn" onclick="quickAdd('ens-h','Ensemble SC Homme','Print Bicolore','bg-white-product',50,'L')">L</button>
+            <button class="size-btn" onclick="quickAdd('ens-h','Ensemble SC Homme','Print Bicolore','bg-white-product',50,'XL')">XL</button>
+            <button class="size-btn" onclick="quickAdd('ens-h','Ensemble SC Homme','Print Bicolore','bg-white-product',50,'XXL')">XXL</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-body">
+        <span class="economy-tag economy-tag-bicolor">✦ Économisez 10€</span>
+        <p class="product-category">Homme · Ensemble</p>
+        <h3 class="product-name">ENSEMBLE SUNSET CLUB</h3>
+        <p class="product-subtitle">Oversized Tee + Short · Print Bicolore</p>
+        <p class="product-colorway">Base blanche · Print #81D8D0 + #FF6F61</p>
+        <div class="size-selector" id="sizes-ens-h">
+          <button class="size-btn" data-size="S">S</button>
+          <button class="size-btn" data-size="M">M</button>
+          <button class="size-btn" data-size="L">L</button>
+          <button class="size-btn" data-size="XL">XL</button>
+          <button class="size-btn" data-size="XXL">XXL</button>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;">
+          <div>
+            <span class="product-price">50,00 €</span>
+            <span style="font-size:11px;color:var(--text-muted);margin-left:6px;text-decoration:line-through;">60,00 €</span>
+          </div>
+          <button class="btn btn-bicolor" style="padding:10px 20px;font-size:12px;"
+            onclick="addToCart('ens-h','Ensemble SC Homme','Print Bicolore','bg-white-product',50)">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ── PIÈCES SÉPARÉES ── -->
+  <div style="margin-bottom:16px;">
+    <p style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:5px;color:var(--text-muted);margin-bottom:16px;">— PIÈCES SÉPARÉES · 30€ CHACUNE —</p>
+  </div>
+  <div class="products-grid">
+
+    <!-- T-Shirt Oversized — Print Bicolore -->
+    <div class="product-card">
+      <div class="product-image">
+        <div class="product-image-placeholder bg-white-product">
+          <!-- Visuel produit à venir : déposer images/tee-homme.jpg -->
+          <img src="images/tee-homme.jpg" alt="T-Shirt Oversized print bicolore" class="product-photo" onerror="this.style.display='none'">
+          <svg width="100" height="130" viewBox="0 0 220 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.95">
+            <path d="M45 22 Q110 4 175 22 L208 100 L175 110 L168 270 L52 270 L45 110 L12 100 Z" fill="#f0f0ec"/>
+            <path d="M75 22 Q110 36 145 22" stroke="#cccccc" stroke-width="1.5" fill="none"/>
+            <text x="110" y="168" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="20" fill="#81D8D0" letter-spacing="2">EMVENT</text>
+            <text x="110" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#FF6F61" letter-spacing="5" opacity="0.9">SUNSET CLUB</text>
+            <line x1="82" y1="176" x2="110" y2="176" stroke="#81D8D0" stroke-width="0.8" opacity="0.5"/>
+            <line x1="110" y1="176" x2="138" y2="176" stroke="#FF6F61" stroke-width="0.8" opacity="0.5"/>
+          </svg>
+          <span style="position:absolute;bottom:14px;font-size:9px;letter-spacing:3px;opacity:0.4">OVERSIZED TEE</span>
+        </div>
+        <span class="product-badge badge-bicolor">Print Bicolore</span>
+        <div class="product-quick-add">
+          <p style="font-size:10px;letter-spacing:3px;color:var(--text-muted);margin-bottom:8px;font-family:'Bebas Neue',sans-serif;">TAILLE RAPIDE</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="size-btn" onclick="quickAdd('ot-h','T-Shirt Oversized SC','Print Bicolore','bg-white-product',30,'S')">S</button>
+            <button class="size-btn" onclick="quickAdd('ot-h','T-Shirt Oversized SC','Print Bicolore','bg-white-product',30,'M')">M</button>
+            <button class="size-btn" onclick="quickAdd('ot-h','T-Shirt Oversized SC','Print Bicolore','bg-white-product',30,'L')">L</button>
+            <button class="size-btn" onclick="quickAdd('ot-h','T-Shirt Oversized SC','Print Bicolore','bg-white-product',30,'XL')">XL</button>
+            <button class="size-btn" onclick="quickAdd('ot-h','T-Shirt Oversized SC','Print Bicolore','bg-white-product',30,'XXL')">XXL</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-body">
+        <p class="product-category">Homme · T-Shirt Oversized</p>
+        <h3 class="product-name">T-SHIRT OVERSIZED SC</h3>
+        <p class="product-colorway">Base blanche · Print #81D8D0 + #FF6F61</p>
+        <div class="size-selector" id="sizes-ot-h">
+          <button class="size-btn" data-size="S">S</button>
+          <button class="size-btn" data-size="M">M</button>
+          <button class="size-btn" data-size="L">L</button>
+          <button class="size-btn" data-size="XL">XL</button>
+          <button class="size-btn" data-size="XXL">XXL</button>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;">
+          <span class="product-price">30,00 €</span>
+          <button class="btn btn-bicolor" style="padding:10px 20px;font-size:12px;"
+            onclick="addToCart('ot-h','T-Shirt Oversized SC','Print Bicolore','bg-white-product',30)">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Short Homme — Print Bicolore -->
+    <div class="product-card">
+      <div class="product-image">
+        <div class="product-image-placeholder bg-white-product">
+          <!-- Visuel produit à venir : déposer images/short-homme.jpg -->
+          <img src="images/short-homme.jpg" alt="Short Homme print bicolore" class="product-photo" onerror="this.style.display='none'">
+          <svg width="100" height="100" viewBox="0 0 220 200" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:0.95">
+            <path d="M18 8 L202 8 L210 88 L155 88 L145 195 L75 195 L65 88 L10 88 Z" fill="#f0f0ec"/>
+            <line x1="18" y1="14" x2="202" y2="14" stroke="#cccccc" stroke-width="1"/>
+            <text x="101" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#81D8D0" letter-spacing="2" font-weight="700">S</text>
+            <text x="119" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#FF6F61" letter-spacing="2" font-weight="700">C</text>
+            <text x="110" y="76" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#FF6F61" letter-spacing="4" opacity="0.7">SUNSET CLUB</text>
+          </svg>
+          <span style="position:absolute;bottom:14px;font-size:9px;letter-spacing:3px;opacity:0.4">SHORT HOMME</span>
+        </div>
+        <span class="product-badge badge-bicolor">Print Bicolore</span>
+        <div class="product-quick-add">
+          <p style="font-size:10px;letter-spacing:3px;color:var(--text-muted);margin-bottom:8px;font-family:'Bebas Neue',sans-serif;">TAILLE RAPIDE</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="size-btn" onclick="quickAdd('sh-h','Short SC Homme','Print Bicolore','bg-white-product',30,'S')">S</button>
+            <button class="size-btn" onclick="quickAdd('sh-h','Short SC Homme','Print Bicolore','bg-white-product',30,'M')">M</button>
+            <button class="size-btn" onclick="quickAdd('sh-h','Short SC Homme','Print Bicolore','bg-white-product',30,'L')">L</button>
+            <button class="size-btn" onclick="quickAdd('sh-h','Short SC Homme','Print Bicolore','bg-white-product',30,'XL')">XL</button>
+            <button class="size-btn" onclick="quickAdd('sh-h','Short SC Homme','Print Bicolore','bg-white-product',30,'XXL')">XXL</button>
+          </div>
+        </div>
+      </div>
+      <div class="product-body">
+        <p class="product-category">Homme · Short</p>
+        <h3 class="product-name">SHORT SC</h3>
+        <p class="product-colorway">Base blanche · Print #81D8D0 + #FF6F61</p>
+        <div class="size-selector" id="sizes-sh-h">
+          <button class="size-btn" data-size="S">S</button>
+          <button class="size-btn" data-size="M">M</button>
+          <button class="size-btn" data-size="L">L</button>
+          <button class="size-btn" data-size="XL">XL</button>
+          <button class="size-btn" data-size="XXL">XXL</button>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;">
+          <span class="product-price">30,00 €</span>
+          <button class="btn btn-bicolor" style="padding:10px 20px;font-size:12px;"
+            onclick="addToCart('sh-h','Short SC Homme','Print Bicolore','bg-white-product',30)">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Shipping info -->
+  <div style="margin-top:48px;padding:28px;background:var(--gray);border:1px solid var(--gray-border);border-radius:4px;display:flex;gap:40px;flex-wrap:wrap;justify-content:center;">
+    <div style="text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:4px;color:var(--tiffany);margin-bottom:6px;">MONDIAL RELAY</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;">3,90 €</div>
+    </div>
+    <div style="width:1px;background:var(--gray-border);"></div>
+    <div style="text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:4px;color:var(--coral);margin-bottom:6px;">COLISSIMO</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;">5,90 €</div>
+    </div>
+    <div style="width:1px;background:var(--gray-border);"></div>
+    <div style="text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:4px;color:var(--white);margin-bottom:6px;">OFFERT DÈS</div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--tiffany);">50,00 €</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">EMVENT</div>
+      <span class="footer-brand-script">Sunset Club</span>
+      <p class="footer-tagline">La collection qui capture l'instant où le soleil rencontre la nuit.</p>
+    </div>
+    <div class="footer-col"><h4>Collections</h4><ul>
+      <li><a href="femme.html">Femme</a></li>
+      <li><a href="homme.html">Homme</a></li>
+      <li><a href="waitlist.html">Waitlist</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Informations</h4><ul>
+      <li><a href="faq-livraison.html">FAQ Livraison</a></li>
+      <li><a href="politique-retour.html">Retours</a></li>
+      <li><a href="cgv.html">CGV</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EMVENT. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="cgv.html">CGV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="politique-retour.html">Retours</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ MINI CART ═══ -->
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header"><h2>VOTRE PANIER</h2><button class="cart-close" onclick="closeCart()">×</button></div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+        <p>Panier vide</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <p class="cart-shipping-note"></p>
+      <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-price" id="cart-total">0.00 €</span></div>
+      <button class="cart-checkout-btn" onclick="checkout()">PAYER VIA STRIPE</button>
+      <p class="cart-stripe-note">Paiement sécurisé · SSL · Stripe</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

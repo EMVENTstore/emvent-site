@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGV — EMVENT Sunset Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html">Homme</a></li>
+    <li><a href="waitlist.html">Waitlist</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="openCart()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Panier <span class="cart-count"></span>
+    </button>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile">
+  <button class="nav-mobile-close" id="mobile-close">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+</div>
+
+<main class="legal-page">
+  <p style="font-size:11px;letter-spacing:4px;color:var(--tiffany);font-family:'Bebas Neue',sans-serif;margin-bottom:12px;">EMVENT · Sunset Club</p>
+  <h1>Conditions Générales de Vente</h1>
+  <p class="subtitle">Dernière mise à jour : juillet 2026</p>
+
+  <h2>1. Présentation & champ d'application</h2>
+  <p>Les présentes Conditions Générales de Vente (ci-après « CGV ») s'appliquent à toutes les ventes conclues par la marque EMVENT (ci-après « le Vendeur ») auprès de toute personne physique non commerçante (ci-après « le Client ») via le site internet emvent.fr.</p>
+  <p>Toute commande passée implique l'acceptation pleine et entière des présentes CGV. Le Client déclare avoir pris connaissance des CGV et les avoir acceptées avant toute passation de commande.</p>
+
+  <h2>2. Produits</h2>
+  <p>Les produits proposés à la vente sont décrits et présentés avec la plus grande exactitude possible. Cependant, en cas d'erreur ou d'omission dans la présentation, la responsabilité du Vendeur ne pourra pas être engagée.</p>
+  <p>Les photographies des produits sont présentées à titre illustratif. De légères variations de couleur peuvent exister entre les visuels en ligne et le produit réel, en raison des configurations d'affichage des écrans.</p>
+  <p>Les produits sont proposés dans la limite des stocks disponibles. En cas d'indisponibilité d'un produit après passation de la commande, le Client sera informé par e-mail dans les plus brefs délais et remboursé intégralement.</p>
+
+  <h2>3. Prix</h2>
+  <p>Les prix sont indiqués en euros (€), hors frais de livraison. Les frais de livraison sont indiqués séparément lors de la finalisation de la commande.</p>
+  <p><strong>TVA non applicable, article 293 B du Code général des impôts</strong> : le Vendeur bénéficie de la franchise en base de TVA. Les prix affichés sont donc nets, sans TVA applicable.</p>
+  <p>Le Vendeur se réserve le droit de modifier ses prix à tout moment. Les produits seront facturés sur la base du tarif en vigueur au moment de la validation de la commande.</p>
+
+  <h2>4. Commande</h2>
+  <p>Le Client sélectionne les produits de son choix, les ajoute au panier et finalise sa commande en renseignant ses coordonnées et ses informations de paiement. La commande est considérée comme ferme et définitive après confirmation du paiement par Stripe.</p>
+  <p>Un e-mail de confirmation de commande est envoyé au Client dans les minutes suivant la validation du paiement. Cet e-mail récapitule les articles commandés, les prix, et l'adresse de livraison.</p>
+  <p>Le Vendeur se réserve le droit d'annuler toute commande d'un Client avec lequel il existerait un litige.</p>
+
+  <h2>5. Paiement</h2>
+  <p>Le paiement s'effectue en ligne et de manière sécurisée via la plateforme Stripe. Les moyens de paiement acceptés sont :</p>
+  <ul>
+    <li>Carte bancaire (Visa, Mastercard, American Express)</li>
+    <li>Apple Pay</li>
+    <li>Google Pay</li>
+  </ul>
+  <p>Toutes les transactions sont sécurisées par un protocole SSL. Le Vendeur ne stocke aucune information de paiement.</p>
+  <p>En cas de refus de paiement par l'établissement bancaire, la commande est automatiquement annulée.</p>
+
+  <h2>6. Livraison</h2>
+  <p>Les commandes sont livrées à l'adresse indiquée par le Client lors de la commande. Les délais et tarifs de livraison sont détaillés dans notre <a href="faq-livraison.html">FAQ Livraison</a>.</p>
+  <p>Les délais annoncés sont des estimations fournies par les transporteurs et ne constituent pas des engagements fermes. Le Vendeur ne peut être tenu responsable des retards liés aux transporteurs.</p>
+  <p>Le transfert de risques intervient au moment de la prise en charge du colis par le transporteur.</p>
+
+  <h2>7. Droit de rétractation</h2>
+  <p>Conformément à la législation en vigueur, le Client dispose d'un délai de 14 jours calendaires à compter de la réception de sa commande pour exercer son droit de rétractation. Les modalités sont détaillées dans notre <a href="politique-retour.html">Politique de Retour</a>.</p>
+
+  <h2>8. Garanties légales</h2>
+  <p>Tous nos produits bénéficient de la garantie légale de conformité (articles L.217-4 et suivants du Code de la consommation) et de la garantie contre les vices cachés (articles 1641 et suivants du Code civil).</p>
+  <p>En cas de non-conformité d'un produit vendu, il pourra être retourné, échangé ou remboursé.</p>
+
+  <h2>9. Responsabilité</h2>
+  <p>Le Vendeur ne pourra être tenu responsable des dommages résultant d'une utilisation incorrecte du produit, d'une négligence ou d'une modification du produit par le Client.</p>
+  <p>En tout état de cause, la responsabilité du Vendeur est limitée au montant de la commande.</p>
+
+  <h2>10. Protection des données personnelles</h2>
+  <p>Les données personnelles collectées lors de la passation d'une commande sont traitées conformément au RGPD (Règlement Général sur la Protection des Données). Pour plus d'informations, consultez nos <a href="mentions-legales.html">Mentions légales</a>.</p>
+
+  <h2>11. Propriété intellectuelle</h2>
+  <p>Tous les éléments du site emvent.fr (textes, images, logo, graphismes, etc.) sont protégés par le droit de la propriété intellectuelle. Toute reproduction, représentation ou utilisation sans autorisation préalable est strictement interdite.</p>
+
+  <h2>12. Droit applicable & litiges</h2>
+  <p>Les présentes CGV sont soumises au droit français. En cas de litige, une solution amiable sera recherchée en priorité (voir l'article 13 « Médiation de la consommation »). À défaut, les tribunaux français seront seuls compétents.</p>
+
+  <h2>13. Médiation de la consommation</h2>
+  <p>Conformément aux articles L.612-1 et suivants du Code de la consommation, le Client a le droit de recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d'un litige l'opposant au Vendeur. Cette démarche n'est possible qu'après avoir adressé une réclamation écrite au Vendeur restée infructueuse. La saisine du médiateur doit intervenir dans un délai d'un an à compter de cette réclamation écrite.</p>
+  <p>Le Vendeur adhère au dispositif de médiation suivant :</p>
+  <ul>
+    <li><strong>Médiateur :</strong> [Nom du médiateur — adhésion en cours, à compléter]</li>
+    <li><strong>Adresse :</strong> [Adresse postale du médiateur]</li>
+    <li><strong>Saisine en ligne :</strong> [URL de saisine du médiateur]</li>
+  </ul>
+
+  <h2>14. Contact</h2>
+  <p>Pour toute question relative aux CGV : <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></p>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">EMVENT</div>
+      <span class="footer-brand-script">Sunset Club</span>
+      <p class="footer-tagline">La collection qui capture l'instant où le soleil rencontre la nuit.</p>
+    </div>
+    <div class="footer-col"><h4>Collections</h4><ul>
+      <li><a href="femme.html">Femme</a></li>
+      <li><a href="homme.html">Homme</a></li>
+      <li><a href="waitlist.html">Waitlist</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Informations</h4><ul>
+      <li><a href="faq-livraison.html">FAQ Livraison</a></li>
+      <li><a href="politique-retour.html">Retours</a></li>
+      <li><a href="cgv.html">CGV</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EMVENT. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="cgv.html">CGV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="politique-retour.html">Retours</a>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header"><h2>VOTRE PANIER</h2><button class="cart-close" onclick="closeCart()">×</button></div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+        <p>Panier vide</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <p class="cart-shipping-note"></p>
+      <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-price" id="cart-total">0.00 €</span></div>
+      <button class="cart-checkout-btn" onclick="checkout()">PAYER VIA STRIPE</button>
+      <p class="cart-stripe-note">Paiement sécurisé · SSL · Stripe</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

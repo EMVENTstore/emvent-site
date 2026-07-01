@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ Livraison — EMVENT Sunset Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html">Homme</a></li>
+    <li><a href="waitlist.html">Waitlist</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="openCart()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Panier <span class="cart-count"></span>
+    </button>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile">
+  <button class="nav-mobile-close" id="mobile-close">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+</div>
+
+<main class="legal-page">
+  <p style="font-size:11px;letter-spacing:4px;color:var(--tiffany);font-family:'Bebas Neue',sans-serif;margin-bottom:12px;">EMVENT · Sunset Club</p>
+  <h1>FAQ Livraison</h1>
+  <p class="subtitle">Tout ce que vous devez savoir sur la livraison de vos commandes EMVENT.</p>
+
+  <!-- TARIFS -->
+  <h2>Tarifs de livraison</h2>
+
+  <table class="shipping-table">
+    <thead>
+      <tr>
+        <th>Mode de livraison</th>
+        <th>Délai estimé</th>
+        <th>Tarif</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Mondial Relay (point relais)</td>
+        <td>3–5 jours ouvrés</td>
+        <td><strong style="color:var(--tiffany)">3,90 €</strong></td>
+      </tr>
+      <tr>
+        <td>Colissimo (domicile)</td>
+        <td>2–3 jours ouvrés</td>
+        <td><strong style="color:var(--coral)">5,90 €</strong></td>
+      </tr>
+      <tr>
+        <td>Livraison offerte</td>
+        <td>—</td>
+        <td><strong style="color:var(--white)">Dès 50 € d'achat</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>La livraison gratuite s'applique automatiquement au moment du paiement dès que votre panier atteint <strong>50,00 €</strong> (frais de livraison non inclus).</p>
+
+  <!-- FAQ -->
+  <h2 style="margin-top:48px;">Questions fréquentes</h2>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Quand ma commande sera-t-elle expédiée ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Les commandes passées avant 14h sont expédiées le jour même (jours ouvrés). Au-delà, elles partent le lendemain ouvré. Vous recevez un e-mail de confirmation avec votre numéro de suivi dès l'expédition.
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Comment suivre ma commande ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Un e-mail de suivi vous est envoyé automatiquement dès l'expédition. Il contient un lien de tracking direct vers le site Mondial Relay ou Colissimo selon le transporteur choisi. Vous pouvez aussi contacter notre service client à <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a>.
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Livrez-vous en dehors de la France métropolitaine ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Actuellement, nous livrons uniquement en France métropolitaine, en Belgique et au Luxembourg via Mondial Relay. Pour toute demande internationale, contactez-nous à <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a>.
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Puis-je modifier l'adresse de livraison après commande ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Si la commande n'a pas encore été expédiée, contactez-nous immédiatement à <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a>. Une fois expédiée, il n'est plus possible de modifier l'adresse — contactez alors directement Colissimo ou Mondial Relay avec votre numéro de suivi.
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Mon colis est indiqué « livré » mais je ne l'ai pas reçu. Que faire ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Vérifiez d'abord auprès de vos voisins ou de votre gardien. Si le colis reste introuvable, contactez-nous dans les 48h suivant la livraison indiquée à <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a> avec votre numéro de commande. Nous ouvrirons une enquête auprès du transporteur.
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      La livraison gratuite s'applique-t-elle aux retours ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Non. Les frais de retour sont à la charge du client, sauf en cas d'article défectueux ou d'erreur de notre part. Consultez notre <a href="politique-retour.html">politique de retour</a> pour plus de détails.
+      </div>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Que faire si mon article arrive endommagé ?
+      <span class="faq-icon">+</span>
+    </button>
+    <div class="faq-answer">
+      <div class="faq-answer-inner">
+        Photographiez immédiatement l'emballage et l'article endommagé, puis contactez-nous à <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a> dans les 48h. Nous organiserons un retour et un remplacement ou remboursement sans frais pour vous.
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:48px;padding:28px;background:var(--gray);border:1px solid var(--gray-border);border-radius:4px;text-align:center;">
+    <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:4px;color:var(--text-muted);margin-bottom:8px;">UNE AUTRE QUESTION ?</p>
+    <a href="mailto:emventstore@gmail.com" class="btn btn-outline-tiffany" style="margin-top:8px;">Nous contacter</a>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">EMVENT</div>
+      <span class="footer-brand-script">Sunset Club</span>
+      <p class="footer-tagline">La collection qui capture l'instant où le soleil rencontre la nuit.</p>
+    </div>
+    <div class="footer-col"><h4>Collections</h4><ul>
+      <li><a href="femme.html">Femme</a></li>
+      <li><a href="homme.html">Homme</a></li>
+      <li><a href="waitlist.html">Waitlist</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Informations</h4><ul>
+      <li><a href="faq-livraison.html">FAQ Livraison</a></li>
+      <li><a href="politique-retour.html">Retours</a></li>
+      <li><a href="cgv.html">CGV</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EMVENT. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="cgv.html">CGV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="politique-retour.html">Retours</a>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header"><h2>VOTRE PANIER</h2><button class="cart-close" onclick="closeCart()">×</button></div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+        <p>Panier vide</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <p class="cart-shipping-note"></p>
+      <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-price" id="cart-total">0.00 €</span></div>
+      <button class="cart-checkout-btn" onclick="checkout()">PAYER VIA STRIPE</button>
+      <p class="cart-stripe-note">Paiement sécurisé · SSL · Stripe</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

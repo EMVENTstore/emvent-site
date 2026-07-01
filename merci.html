@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merci — EMVENT Sunset Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .merci-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .merci-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 50%, rgba(129,216,208,0.10) 0%, transparent 65%),
+        #080808;
+    }
+    .merci-content { position: relative; z-index: 2; max-width: 520px; }
+    .merci-icon {
+      font-size: 56px;
+      margin-bottom: 28px;
+      display: block;
+    }
+    .merci-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(52px, 10vw, 88px);
+      letter-spacing: 6px;
+      line-height: 0.95;
+      margin-bottom: 12px;
+    }
+    .merci-script {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(24px, 4vw, 40px);
+      color: var(--tiffany);
+      display: block;
+      margin-bottom: 28px;
+    }
+    .merci-body {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.9;
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html">Homme</a></li>
+    <li><a href="waitlist.html">Waitlist</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile">
+  <button class="nav-mobile-close" id="mobile-close">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+</div>
+
+<section class="merci-page">
+  <div class="merci-bg"></div>
+  <div class="hero-particles"></div>
+  <div class="merci-content">
+    <span class="merci-icon">✦</span>
+    <h1 class="merci-title">MERCI</h1>
+    <span class="merci-script">votre commande est confirmée</span>
+    <p class="merci-body">
+      Un e-mail de confirmation vous a été envoyé avec le récapitulatif de votre commande et les informations de suivi dès l'expédition.<br><br>
+      Bienvenue dans le club.
+    </p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
+      <a href="femme.html" class="btn btn-secondary">Continuer mes achats</a>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+<script>
+  /* Vider le panier local */
+  localStorage.removeItem('emvent_cart');
+
+  /* Déclencher l'email de confirmation commande via Brevo */
+  (async function sendOrderConfirmation() {
+    const params = new URLSearchParams(window.location.search);
+    const sessionId = params.get('session_id');
+    if (!sessionId) return;
+
+    try {
+      const res = await fetch('/.netlify/functions/send-order-confirmation', {
+        method:  'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body:    JSON.stringify({ sessionId }),
+      });
+      const data = await res.json();
+      if (data.orderId) {
+        const refEl = document.getElementById('order-ref');
+        if (refEl) refEl.textContent = `Référence : #${data.orderId}`;
+      }
+    } catch (e) {
+      console.warn('Confirmation email:', e.message);
+    }
+  })();
+</script>
+</body>
+</html>

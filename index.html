@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMVENT — Sunset Club</title>
+  <meta name="description" content="EMVENT Sunset Club — Collection Premium. Tiffany Blue &amp; Coral. Drop exclusif.">
+  <meta property="og:title" content="EMVENT — Sunset Club">
+  <meta property="og:description" content="La nouvelle collection premium nightlife.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo" aria-label="EMVENT">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html">Homme</a></li>
+    <li><a href="waitlist.html">Waitlist</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="nav-cart" onclick="openCart()" aria-label="Panier">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Panier <span class="cart-count"></span>
+    </button>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="nav-mobile" id="nav-mobile" role="dialog" aria-label="Menu navigation">
+  <button class="nav-mobile-close" id="mobile-close" aria-label="Fermer">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+  <a href="faq-livraison.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Livraison</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-particles"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">Collection Exclusive · 2026</p>
+    <h1 class="hero-title">EMVENT</h1>
+    <span class="hero-script">Sunset Club</span>
+    <div class="hero-divider"></div>
+
+    <p class="countdown-label">— DROP IN —</p>
+    <div class="countdown" aria-label="Compte à rebours">
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-days">00</span>
+        <span class="countdown-label-unit">Jours</span>
+      </div>
+      <span class="countdown-sep" aria-hidden="true">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-hours">00</span>
+        <span class="countdown-label-unit">Heures</span>
+      </div>
+      <span class="countdown-sep" aria-hidden="true">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-mins">00</span>
+        <span class="countdown-label-unit">Minutes</span>
+      </div>
+      <span class="countdown-sep" aria-hidden="true">:</span>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="cd-secs">00</span>
+        <span class="countdown-label-unit">Secondes</span>
+      </div>
+    </div>
+
+    <div class="hero-cta">
+      <a href="waitlist.html" class="btn btn-primary">Rejoindre la Waitlist</a>
+      <a href="femme.html" class="btn btn-secondary">Voir la Collection</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <svg width="14" height="24" viewBox="0 0 14 24" fill="none" stroke="currentColor" stroke-width="1.2">
+      <rect x="1" y="1" width="12" height="22" rx="6"/>
+      <circle cx="7" cy="6" r="2" fill="currentColor" stroke="none"/>
+    </svg>
+    Découvrir
+  </div>
+</section>
+
+<!-- ═══ CONCEPT STRIP ═══ -->
+<div class="concept-strip" aria-hidden="true">
+  <div class="concept-strip-inner">
+    <!-- doubled for seamless loop -->
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>SUNSET CLUB</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>COLLECTION 2026</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>TIFFANY BLUE</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>CORAL RED</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>DROP EXCLUSIF</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>PREMIUM NIGHTLIFE</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>EMVENT</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>SUNSET CLUB</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>COLLECTION 2026</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>TIFFANY BLUE</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>CORAL RED</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>DROP EXCLUSIF</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>PREMIUM NIGHTLIFE</span>
+    <span class="concept-strip-item"><span class="concept-strip-dot"></span>EMVENT</span>
+  </div>
+</div>
+
+<!-- ═══ COLLECTIONS GRID ═══ -->
+<section class="section-full" style="padding: 0;">
+  <div class="collections-grid">
+    <a href="femme.html" class="collection-card" aria-label="Collection Femme">
+      <div class="collection-card-bg femme">
+        <svg class="card-product-shape" style="right:10%;" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M60 20 Q100 0 140 20 L160 80 Q140 70 120 75 L120 280 L80 280 L80 75 Q60 70 40 80 Z" fill="#81D8D0"/>
+        </svg>
+      </div>
+      <div class="collection-card-overlay">
+        <span class="collection-card-tag">Sunset Club · Femme</span>
+        <h2 class="collection-card-title">COLLECTION<br>FEMME</h2>
+        <span class="collection-card-link">Découvrir <span></span></span>
+      </div>
+    </a>
+
+    <a href="homme.html" class="collection-card" aria-label="Collection Homme">
+      <div class="collection-card-bg homme">
+        <svg class="card-product-shape" style="right:10%;" viewBox="0 0 200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 20 Q100 0 150 20 L180 90 L150 100 L150 280 L50 280 L50 100 L20 90 Z" fill="#FF6F61"/>
+        </svg>
+      </div>
+      <div class="collection-card-overlay">
+        <span class="collection-card-tag">Sunset Club · Homme</span>
+        <h2 class="collection-card-title">COLLECTION<br>HOMME</h2>
+        <span class="collection-card-link">Découvrir <span></span></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ═══ ABOUT / CONCEPT ═══ -->
+<section class="section">
+  <div class="section-header">
+    <p class="section-eyebrow">Le concept</p>
+    <h2 class="section-title">L'HEURE DORÉE</h2>
+    <span class="section-script">quand le soleil rencontre la nuit</span>
+    <p class="section-sub">
+      Sunset Club est né d'une vision : capturer l'instant où l'énergie du jour se transforme en magie nocturne.
+      Des pièces premium, deux colorways iconiques, une seule collection.
+    </p>
+  </div>
+
+  <div style="display:grid; grid-template-columns: repeat(3,1fr); gap:2px; max-width:900px; margin: 0 auto;" class="concept-blocks">
+    <div style="background:var(--gray); border:1px solid var(--gray-border); padding:40px 28px; text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif; font-size:42px; color:var(--tiffany); margin-bottom:8px;">04</div>
+      <div style="font-size:10px; letter-spacing:4px; color:var(--text-muted); text-transform:uppercase;">Pièces</div>
+    </div>
+    <div style="background:var(--gray); border:1px solid var(--gray-border); padding:40px 28px; text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif; font-size:42px; color:var(--coral); margin-bottom:8px;">02</div>
+      <div style="font-size:10px; letter-spacing:4px; color:var(--text-muted); text-transform:uppercase;">Colorways</div>
+    </div>
+    <div style="background:var(--gray); border:1px solid var(--gray-border); padding:40px 28px; text-align:center;">
+      <div style="font-family:'Bebas Neue',sans-serif; font-size:42px; color:var(--white); margin-bottom:8px;">01</div>
+      <div style="font-size:10px; letter-spacing:4px; color:var(--text-muted); text-transform:uppercase;">Drop</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WAITLIST CTA SECTION ═══ -->
+<section class="section-full waitlist-section">
+  <div class="section" style="padding-top:80px; padding-bottom:80px;">
+    <div class="section-header">
+      <p class="section-eyebrow">Accès prioritaire</p>
+      <h2 class="section-title">SOYEZ LES PREMIERS</h2>
+      <span class="section-script">avant tout le monde</span>
+      <p class="section-sub">Rejoignez la waitlist et recevez un accès 24h avant le drop public.</p>
+    </div>
+
+    <div style="text-align:center;">
+      <a href="waitlist.html" class="btn btn-primary" style="font-size:17px; padding:18px 48px;">
+        Rejoindre la Waitlist
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">EMVENT</div>
+      <span class="footer-brand-script">Sunset Club</span>
+      <p class="footer-tagline">La collection qui capture l'instant où le soleil rencontre la nuit.</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social" aria-label="Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="5"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+        <a href="#" class="footer-social" aria-label="TikTok">
+          <svg width="13" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.16 8.16 0 004.77 1.52V6.76a4.85 4.85 0 01-1-.07z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Collections</h4>
+      <ul>
+        <li><a href="femme.html">Femme</a></li>
+        <li><a href="homme.html">Homme</a></li>
+        <li><a href="waitlist.html">Waitlist</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Informations</h4>
+      <ul>
+        <li><a href="faq-livraison.html">FAQ Livraison</a></li>
+        <li><a href="politique-retour.html">Retours</a></li>
+        <li><a href="cgv.html">CGV</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+        <li><a href="waitlist.html">Rejoindre la Waitlist</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 EMVENT. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="cgv.html">CGV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="politique-retour.html">Retours</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ MINI CART ═══ -->
+<div class="cart-overlay" id="cart-overlay" role="dialog" aria-label="Votre panier">
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header">
+      <h2>VOTRE PANIER</h2>
+      <button class="cart-close" onclick="closeCart()" aria-label="Fermer">×</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <p>Panier vide</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <p class="cart-shipping-note"></p>
+      <div class="cart-total">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-price" id="cart-total">0.00 €</span>
+      </div>
+      <button class="cart-checkout-btn" onclick="checkout()">PAYER VIA STRIPE</button>
+      <p class="cart-stripe-note">Paiement sécurisé · SSL · Stripe</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/countdown.js"></script>
+</body>
+</html>

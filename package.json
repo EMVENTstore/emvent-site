@@ -1,0 +1,16 @@
+{
+  "name": "emvent-site",
+  "version": "1.0.0",
+  "description": "EMVENT Sunset Club — E-commerce site",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "stripe": "^14.0.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

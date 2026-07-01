@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentions Légales — EMVENT Sunset Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html">Homme</a></li>
+    <li><a href="waitlist.html">Waitlist</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="openCart()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Panier <span class="cart-count"></span>
+    </button>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile">
+  <button class="nav-mobile-close" id="mobile-close">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+</div>
+
+<main class="legal-page">
+  <p style="font-size:11px;letter-spacing:4px;color:var(--tiffany);font-family:'Bebas Neue',sans-serif;margin-bottom:12px;">EMVENT · Sunset Club</p>
+  <h1>Mentions Légales</h1>
+  <p class="subtitle">Dernière mise à jour : juillet 2026</p>
+
+  <h2>1. Éditeur du site</h2>
+  <p>Le site emvent.fr est édité par :</p>
+  <ul>
+    <li><strong>Marque :</strong> EMVENT</li>
+    <li><strong>Exploitant :</strong> Morgan CHOMBLET — Entrepreneur Individuel (EI)</li>
+    <li><strong>Forme juridique :</strong> Entreprise Individuelle — micro-entreprise (auto-entrepreneur)</li>
+    <li><strong>Numéro SIRET :</strong> 934 526 773 00015</li>
+    <li><strong>Immatriculation :</strong> SIREN 934 526 773 — RCS de Foix</li>
+    <li><strong>Siège social :</strong> Avenue Gabriel Péri, 09600 Laroque d'Olmes, France</li>
+    <li><strong>Téléphone :</strong> <a href="tel:+33607005982">+33 6 07 00 59 82</a></li>
+    <li><strong>E-mail :</strong> <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+    <li><strong>Directeur de la publication :</strong> Morgan CHOMBLET</li>
+    <li><strong>TVA :</strong> TVA non applicable, article 293 B du CGI (franchise en base de TVA)</li>
+  </ul>
+
+  <h2>2. Hébergement</h2>
+  <p>Le site est hébergé par :</p>
+  <ul>
+    <li><strong>Société :</strong> Netlify, Inc.</li>
+    <li><strong>Adresse :</strong> 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis</li>
+    <li><strong>Site web :</strong> netlify.com</li>
+  </ul>
+
+  <h2>3. Propriété intellectuelle</h2>
+  <p>L'ensemble du contenu du site emvent.fr — textes, images, graphismes, logo, icônes, sons, logiciels — est la propriété exclusive d'EMVENT ou de ses partenaires et est protégé par les lois françaises et internationales relatives à la propriété intellectuelle.</p>
+  <p>Toute reproduction, représentation, modification, publication, adaptation ou exploitation partielle ou totale des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans autorisation écrite préalable d'EMVENT.</p>
+
+  <h2>4. Protection des données personnelles (RGPD)</h2>
+
+  <h3>4.1 Responsable du traitement</h3>
+  <p>EMVENT est le responsable du traitement des données personnelles collectées via le site.</p>
+
+  <h3>4.2 Données collectées</h3>
+  <p>Nous collectons les données suivantes :</p>
+  <ul>
+    <li><strong>Lors d'une commande :</strong> nom, prénom, adresse e-mail, adresse postale, numéro de téléphone, données de paiement (traitées directement par Stripe)</li>
+    <li><strong>Lors d'une inscription à la waitlist :</strong> prénom, adresse e-mail, préférences de collection</li>
+    <li><strong>Navigation :</strong> données techniques anonymisées (adresse IP, navigateur, pages visitées)</li>
+  </ul>
+
+  <h3>4.3 Finalités du traitement</h3>
+  <p>Vos données sont utilisées pour :</p>
+  <ul>
+    <li>Traiter et expédier vos commandes</li>
+    <li>Vous envoyer des confirmations et notifications de suivi</li>
+    <li>Gérer la liste d'attente et vous notifier du drop</li>
+    <li>Améliorer l'expérience utilisateur du site</li>
+    <li>Respecter nos obligations légales et comptables</li>
+  </ul>
+
+  <h3>4.4 Durée de conservation</h3>
+  <p>Les données de commande sont conservées 5 ans à compter de la transaction (obligation légale). Les données de waitlist sont supprimées dans les 12 mois suivant le drop concerné.</p>
+
+  <h3>4.5 Partage des données</h3>
+  <p>Vos données peuvent être transmises à :</p>
+  <ul>
+    <li><strong>Stripe</strong> — traitement des paiements</li>
+    <li><strong>Brevo (Sendinblue)</strong> — envoi des e-mails transactionnels et gestion de la waitlist</li>
+    <li><strong>Mondial Relay / La Poste (Colissimo)</strong> — livraison des commandes</li>
+    <li><strong>Netlify</strong> — hébergement du site</li>
+  </ul>
+  <p>Ces partenaires sont soumis à des obligations de confidentialité strictes. Aucune donnée n'est vendue à des tiers.</p>
+
+  <h3>4.6 Vos droits</h3>
+  <p>Conformément au RGPD, vous disposez des droits suivants :</p>
+  <ul>
+    <li>Droit d'accès à vos données</li>
+    <li>Droit de rectification</li>
+    <li>Droit à l'effacement (« droit à l'oubli »)</li>
+    <li>Droit à la portabilité</li>
+    <li>Droit d'opposition au traitement</li>
+    <li>Droit de limitation du traitement</li>
+  </ul>
+  <p>Pour exercer ces droits, contactez-nous à <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a>. Vous pouvez également introduire une réclamation auprès de la CNIL (cnil.fr).</p>
+
+  <h2>5. Cookies</h2>
+  <p>Le site emvent.fr utilise uniquement des cookies techniques strictement nécessaires au fonctionnement du panier (stockage local). Aucun cookie publicitaire ou de tracking tiers n'est utilisé.</p>
+
+  <h2>6. Paiement sécurisé</h2>
+  <p>Les paiements sont entièrement gérés par <strong>Stripe</strong> (stripe.com), prestataire certifié PCI DSS niveau 1. EMVENT ne stocke ni ne transmet aucun numéro de carte bancaire.</p>
+
+  <h2>7. Liens hypertextes</h2>
+  <p>Le site peut contenir des liens vers des sites tiers. EMVENT ne contrôle pas le contenu de ces sites et décline toute responsabilité quant à leur contenu ou à leur politique de confidentialité.</p>
+
+  <h2>8. Droit applicable</h2>
+  <p>Le présent site et ses mentions légales sont soumis au droit français. En cas de litige, les tribunaux français seront seuls compétents.</p>
+
+  <h2>9. Contact</h2>
+  <p>Pour toute question : <a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></p>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">EMVENT</div>
+      <span class="footer-brand-script">Sunset Club</span>
+      <p class="footer-tagline">La collection qui capture l'instant où le soleil rencontre la nuit.</p>
+    </div>
+    <div class="footer-col"><h4>Collections</h4><ul>
+      <li><a href="femme.html">Femme</a></li>
+      <li><a href="homme.html">Homme</a></li>
+      <li><a href="waitlist.html">Waitlist</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Informations</h4><ul>
+      <li><a href="faq-livraison.html">FAQ Livraison</a></li>
+      <li><a href="politique-retour.html">Retours</a></li>
+      <li><a href="cgv.html">CGV</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EMVENT. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="cgv.html">CGV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="politique-retour.html">Retours</a>
+    </div>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header"><h2>VOTRE PANIER</h2><button class="cart-close" onclick="closeCart()">×</button></div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+        <p>Panier vide</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <p class="cart-shipping-note"></p>
+      <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-price" id="cart-total">0.00 €</span></div>
+      <button class="cart-checkout-btn" onclick="checkout()">PAYER VIA STRIPE</button>
+      <p class="cart-stripe-note">Paiement sécurisé · SSL · Stripe</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

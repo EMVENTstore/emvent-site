@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waitlist — EMVENT Sunset Club</title>
+  <meta name="description" content="Rejoignez la waitlist EMVENT Sunset Club et accédez en avant-première au drop exclusif.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .waitlist-hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding: calc(var(--nav-h) + 40px) 20px 80px;
+    }
+    .waitlist-hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 30% 50%, rgba(129,216,208,0.10) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 40% at 70% 50%, rgba(255,111,97,0.08) 0%, transparent 60%),
+        #080808;
+    }
+    .waitlist-container {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      max-width: 960px;
+      width: 100%;
+      align-items: center;
+    }
+    @media (max-width: 768px) {
+      .waitlist-container { grid-template-columns: 1fr; gap: 48px; }
+      .waitlist-left { text-align: center; }
+    }
+    .waitlist-left {}
+    .waitlist-eyebrow {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 11px;
+      letter-spacing: 7px;
+      color: var(--tiffany);
+      margin-bottom: 16px;
+    }
+    .waitlist-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(52px, 8vw, 88px);
+      line-height: 0.95;
+      letter-spacing: 4px;
+      margin-bottom: 12px;
+    }
+    .waitlist-script {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(24px, 4vw, 40px);
+      color: var(--coral);
+      display: block;
+      margin-bottom: 28px;
+    }
+    .waitlist-body {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.9;
+      margin-bottom: 36px;
+    }
+    .waitlist-perks {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .perk {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+    }
+    .perk-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(129,216,208,0.12);
+      border: 1px solid rgba(129,216,208,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 12px;
+    }
+    .waitlist-card {
+      background: var(--gray);
+      border: 1px solid var(--gray-border);
+      border-radius: 6px;
+      padding: 44px 40px;
+    }
+    @media (max-width: 480px) { .waitlist-card { padding: 32px 24px; } }
+    .waitlist-card-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 4px;
+      margin-bottom: 6px;
+    }
+    .waitlist-card-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      letter-spacing: 1px;
+    }
+    .counter-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(129,216,208,0.08);
+      border: 1px solid rgba(129,216,208,0.2);
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--tiffany);
+      font-family: 'Bebas Neue', sans-serif;
+      margin-bottom: 24px;
+    }
+    .counter-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--tiffany);
+      animation: pulse-dot 2s infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.8); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Brevo est utilisé côté serveur — plus besoin du form Netlify caché -->
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">EMVENT</span>
+    <span class="nav-logo-sub">Sunset Club</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="femme.html">Femme</a></li>
+    <li><a href="homme.html">Homme</a></li>
+    <li><a href="waitlist.html" style="color:var(--tiffany)">Waitlist</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="openCart()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Panier <span class="cart-count"></span>
+    </button>
+    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div class="nav-mobile" id="nav-mobile">
+  <button class="nav-mobile-close" id="mobile-close">×</button>
+  <a href="femme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Femme</a>
+  <a href="homme.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Homme</a>
+  <a href="waitlist.html" onclick="document.getElementById('nav-mobile').classList.remove('open')">Waitlist</a>
+</div>
+
+<!-- ═══ WAITLIST HERO ═══ -->
+<section class="waitlist-hero">
+  <div class="waitlist-hero-bg"></div>
+  <div class="hero-particles"></div>
+
+  <div class="waitlist-container">
+    <!-- LEFT — copy -->
+    <div class="waitlist-left">
+      <p class="waitlist-eyebrow">Accès prioritaire</p>
+      <h1 class="waitlist-title">REJOIGNEZ<br>LA LISTE</h1>
+      <span class="waitlist-script">avant tout le monde</span>
+      <p class="waitlist-body">
+        Le drop Sunset Club est limité. Les membres de la waitlist reçoivent un lien d'accès exclusif 24h avant l'ouverture au public — et parfois des surprises.
+      </p>
+      <div class="waitlist-perks">
+        <div class="perk">
+          <span class="perk-icon">24h</span>
+          <span>Accès prioritaire 24h avant le drop public</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon">✦</span>
+          <span>Notification directe par e-mail à l'ouverture</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon">→</span>
+          <span>Aperçu exclusif des pièces avant annonce officielle</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT — form -->
+    <div class="waitlist-card">
+      <div class="counter-badge">
+        <span class="counter-dot"></span>
+        Liste active
+      </div>
+      <h2 class="waitlist-card-title">S'INSCRIRE</h2>
+      <p class="waitlist-card-sub">Gratuit · Sans engagement · Désabonnement en un clic</p>
+
+      <form id="waitlist-form" novalidate>
+        <!-- Anti-bot honeypot (vérifié côté serveur) -->
+        <input type="text" name="bot_field" style="display:none;" tabindex="-1" autocomplete="off">
+
+        <div class="form-group">
+          <label class="form-label" for="wl-prenom">Prénom</label>
+          <input class="form-input" type="text" id="wl-prenom" name="prenom" placeholder="Votre prénom" required autocomplete="given-name">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="wl-email">Adresse e-mail</label>
+          <input class="form-input" type="email" id="wl-email" name="email" placeholder="votre@email.com" required autocomplete="email">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="wl-genre">Collection</label>
+          <select class="form-input form-select" id="wl-genre" name="genre">
+            <option value="">Je m'intéresse à…</option>
+            <option value="femme">Collection Femme</option>
+            <option value="homme">Collection Homme</option>
+            <option value="les-deux">Les deux</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="wl-colorway">Colorway préféré</label>
+          <select class="form-input form-select" id="wl-colorway" name="colorway">
+            <option value="">Votre colorway préféré</option>
+            <option value="tiffany">Tiffany Blue</option>
+            <option value="coral">Coral Sunset</option>
+            <option value="les-deux">Les deux !</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px;font-size:16px;padding:17px;">
+          REJOINDRE LA WAITLIST
+        </button>
+
+        <p class="waitlist-privacy">
+          En vous inscrivant, vous acceptez de recevoir des e-mails de la marque EMVENT.
+          Aucun spam — <a href="mentions-legales.html">politique de confidentialité</a>.
+        </p>
+      </form>
+
+      <div class="waitlist-success" id="waitlist-success">
+        <div class="waitlist-success-icon">✦</div>
+        <h3>VOUS ÊTES SUR LA LISTE</h3>
+        <p>Nous vous contacterons 24h avant le drop.<br>Gardez un œil sur votre boîte mail.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer" style="margin-top:0;">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">EMVENT</div>
+      <span class="footer-brand-script">Sunset Club</span>
+      <p class="footer-tagline">La collection qui capture l'instant où le soleil rencontre la nuit.</p>
+    </div>
+    <div class="footer-col"><h4>Collections</h4><ul>
+      <li><a href="femme.html">Femme</a></li>
+      <li><a href="homme.html">Homme</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Informations</h4><ul>
+      <li><a href="faq-livraison.html">FAQ Livraison</a></li>
+      <li><a href="politique-retour.html">Retours</a></li>
+      <li><a href="cgv.html">CGV</a></li>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+    </ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul>
+      <li><a href="mailto:emventstore@gmail.com">emventstore@gmail.com</a></li>
+    </ul></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EMVENT. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="cgv.html">CGV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ MINI CART ═══ -->
+<div class="cart-overlay" id="cart-overlay">
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+  <div class="cart-sidebar">
+    <div class="cart-header"><h2>VOTRE PANIER</h2><button class="cart-close" onclick="closeCart()">×</button></div>
+    <div class="cart-items" id="cart-items">
+      <div class="cart-empty" id="cart-empty">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>
+        <p>Panier vide</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <p class="cart-shipping-note"></p>
+      <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-price" id="cart-total">0.00 €</span></div>
+      <button class="cart-checkout-btn" onclick="checkout()">PAYER VIA STRIPE</button>
+      <p class="cart-stripe-note">Paiement sécurisé · SSL · Stripe</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
