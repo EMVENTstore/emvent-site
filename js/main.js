@@ -282,6 +282,43 @@ function initWaitlist() {
   });
 }
 
+/* ── REVEAL ON SCROLL (visuel uniquement) ──
+   Ajoute .reveal-item aux blocs et les révèle à l'entrée dans le viewport.
+   Repli sûr : sans IntersectionObserver ou en motion réduit, rien n'est masqué. */
+function initReveal() {
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const targets = document.querySelectorAll(
+    '.section-header, .product-card, .collection-card, .colorway-panel, .waitlist-card, .faq-item'
+  );
+  if (targets.length === 0) return;
+
+  /* Active le mode reveal (le CSS ne masque qu'à partir d'ici) */
+  document.documentElement.classList.add('has-reveal');
+
+  /* Décalage en cascade au sein d'un même parent */
+  const siblingsIndex = new Map();
+  targets.forEach(el => {
+    const parent = el.parentElement;
+    const i = siblingsIndex.get(parent) || 0;
+    el.style.setProperty('--reveal-delay', `${Math.min(i * 0.08, 0.4)}s`);
+    siblingsIndex.set(parent, i + 1);
+    el.classList.add('reveal-item');
+  });
+
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  targets.forEach(el => io.observe(el));
+}
+
 /* ── INIT ── */
 document.addEventListener('DOMContentLoaded', () => {
   initNav();
@@ -291,4 +328,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaq();
   initParticles();
   initWaitlist();
+  initReveal();
 });

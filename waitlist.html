@@ -23,9 +23,20 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(ellipse 60% 50% at 30% 50%, rgba(129,216,208,0.10) 0%, transparent 60%),
-        radial-gradient(ellipse 50% 40% at 70% 50%, rgba(255,111,97,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 28% 52%, rgba(129,216,208,0.12) 0%, transparent 62%),
+        radial-gradient(ellipse 50% 40% at 74% 46%, rgba(255,111,97,0.09) 0%, transparent 60%),
         #080808;
+    }
+    /* ligne d'horizon sunset */
+    .waitlist-hero-bg::after {
+      content: '';
+      position: absolute;
+      left: 50%; bottom: 10%;
+      transform: translateX(-50%);
+      width: min(640px, 80vw);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(129,216,208,0.35) 35%, rgba(255,111,97,0.3) 65%, transparent);
+      box-shadow: 0 0 28px 2px rgba(129,216,208,0.14);
     }
     .waitlist-container {
       position: relative;
@@ -40,14 +51,25 @@
     @media (max-width: 768px) {
       .waitlist-container { grid-template-columns: 1fr; gap: 48px; }
       .waitlist-left { text-align: center; }
+      .waitlist-perks { align-items: center; }
     }
-    .waitlist-left {}
+    /* Entrée orchestrée gauche → droite */
+    .waitlist-left { animation: wlRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.05s; }
+    .waitlist-card { animation: wlRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) backwards 0.22s; }
+    @keyframes wlRise {
+      from { opacity: 0; transform: translateY(26px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .waitlist-left, .waitlist-card { animation: none; }
+    }
     .waitlist-eyebrow {
       font-family: 'Bebas Neue', sans-serif;
       font-size: 11px;
       letter-spacing: 7px;
       color: var(--tiffany);
       margin-bottom: 16px;
+      text-shadow: 0 0 20px rgba(129,216,208,0.4);
     }
     .waitlist-title {
       font-family: 'Bebas Neue', sans-serif;
@@ -55,6 +77,10 @@
       line-height: 0.95;
       letter-spacing: 4px;
       margin-bottom: 12px;
+      background: linear-gradient(180deg, #ffffff 0%, rgba(255,255,255,0.9) 60%, rgba(255,255,255,0.55) 115%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
     }
     .waitlist-script {
       font-family: 'Great Vibes', cursive;
@@ -62,6 +88,7 @@
       color: var(--coral);
       display: block;
       margin-bottom: 28px;
+      text-shadow: 0 0 30px rgba(255,111,97,0.3);
     }
     .waitlist-body {
       font-size: 14px;
@@ -80,7 +107,9 @@
       gap: 14px;
       font-size: 13px;
       color: rgba(255,255,255,0.6);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s;
     }
+    .perk:hover { transform: translateX(4px); color: rgba(255,255,255,0.85); }
     .perk-icon {
       width: 28px;
       height: 28px;
@@ -92,12 +121,29 @@
       justify-content: center;
       flex-shrink: 0;
       font-size: 12px;
+      color: var(--tiffany);
+      transition: box-shadow 0.25s, border-color 0.25s;
+    }
+    .perk:hover .perk-icon {
+      border-color: rgba(129,216,208,0.5);
+      box-shadow: 0 0 16px rgba(129,216,208,0.25);
     }
     .waitlist-card {
-      background: var(--gray);
+      background: linear-gradient(180deg, #171717 0%, #121212 100%);
       border: 1px solid var(--gray-border);
-      border-radius: 6px;
+      border-radius: 8px;
       padding: 44px 40px;
+      position: relative;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.45);
+    }
+    /* liseré dégradé au sommet de la carte */
+    .waitlist-card::before {
+      content: '';
+      position: absolute;
+      top: -1px; left: 24px; right: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--tiffany) 35%, var(--coral) 65%, transparent);
+      opacity: 0.7;
     }
     @media (max-width: 480px) { .waitlist-card { padding: 32px 24px; } }
     .waitlist-card-title {
@@ -130,6 +176,7 @@
       width: 6px; height: 6px;
       border-radius: 50%;
       background: var(--tiffany);
+      box-shadow: 0 0 8px rgba(129,216,208,0.7);
       animation: pulse-dot 2s infinite;
     }
     @keyframes pulse-dot {
