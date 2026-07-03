@@ -6,7 +6,7 @@
 const { getContactsByList, sendEmail, templates } = require('./brevo-utils');
 
 /* ── Date du drop — synchroniser avec js/countdown.js ── */
-const DROP_DATE = new Date('2026-07-04T20:00:00+02:00');
+const DROP_DATE = new Date('2026-07-17T18:00:00+02:00');
 
 exports.handler = async (event) => {
   const isManual = event.httpMethod === 'POST';

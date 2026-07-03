@@ -1,5 +1,5 @@
 /* DROP DATE — modifiez ici */
-const DROP_DATE = new Date('2026-07-04T20:00:00+02:00');
+const DROP_DATE = new Date('2026-07-17T18:00:00+02:00');
 
 function pad(n) { return String(n).padStart(2, '0'); }
 
